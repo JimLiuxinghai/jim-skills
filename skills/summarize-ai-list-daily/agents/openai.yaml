@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-List Daily Summary"
+  short_description: "总结昨日 ai-list Markdown 到 daily.md 文件"
+  default_prompt: "Use $summarize-ai-list-daily to summarize all markdown sources under the previous-day /Users/yangyilin/docs/ai-list/YYYY-MM-DD folder into daily.md, prioritizing technically deep and high-signal content."

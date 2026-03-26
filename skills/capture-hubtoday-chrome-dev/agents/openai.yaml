@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily AI Archive Capture"
+  short_description: "当日 HubToday 与昨日博客归档到昨日目录"
+  default_prompt: "Use $capture-hubtoday-chrome-dev with $agent-reach to archive today's HubToday AI digest and yesterday's Chrome Developers, OpenAI, and Claude blog updates under /Users/yangyilin/docs/ai-list, storing HubToday in yesterday's folder."

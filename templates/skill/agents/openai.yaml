@@ -1,0 +1,4 @@
+interface:
+  display_name: "Your Skill Name"
+  short_description: "一句话说明这个 skill 干什么"
+  default_prompt: "Use $your-skill-name to perform the documented workflow and produce the expected output."

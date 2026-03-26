@@ -1,0 +1,4 @@
+interface:
+  display_name: "X AI Lists Capture"
+  short_description: "抓取指定 X Lists 最近 1 小时推文并落盘"
+  default_prompt: "Use $capture-x-ai-lists with $agent-reach/xreach to collect the last 1 hour of tweets from the two configured X lists and save them under /Users/yangyilin/docs/ai-list."
