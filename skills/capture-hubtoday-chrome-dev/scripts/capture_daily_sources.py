@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 HUBTODAY_HOME = "https://ai.hubtoday.app/"
 CHROME_BLOG_HOME = "https://developer.chrome.com/blog?authuser=1&hl=en"
 CHROME_BLOG_RSS = "https://developer.chrome.com/static/blog/feed.xml"
-OPENAI_BLOG_RSS = "https://openai.com/blog/rss.xml"
+OPENAI_BLOG_RSS = "https://openai.com/news/rss.xml"
 CLAUDE_BLOG_HOME = "https://www.anthropic.com/blog"
 DEFAULT_ROOT = "/Users/yangyilin/docs/ai-list"
 DEFAULT_TIMEZONE = "Asia/Shanghai"

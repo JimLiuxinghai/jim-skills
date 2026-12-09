@@ -2,6 +2,26 @@
 
 Use `$agent-reach` as the access policy and `xreach` as the actual upstream Twitter/X tool.
 
+## ⚠️ Authentication Required
+
+**Critical**: `xreach` requires explicit auth tokens. It does NOT auto-read cookies from environment variables or browser. You MUST pass them directly:
+
+```bash
+# Set these from user Twitter cookies
+TWITTER_AUTH_TOKEN="your_auth_token_here"
+TWITTER_CT0="your_ct0_cookie_here"
+
+# Pass tokens explicitly to every xreach command
+xreach --auth-token "$TWITTER_AUTH_TOKEN" --ct0 "$TWITTER_CT0" list-tweets "https://x.com/i/lists/2013541376945013033" --json -n 20
+```
+
+The alternative `twitter` CLI (from twitter-cli package) can use environment variables directly:
+```bash
+export TWITTER_AUTH_TOKEN="..."
+export TWITTER_CT0="..."
+twitter list "https://x.com/i/lists/..." -n 20 --json
+```
+
 ## Channel Check
 
 Preferred:

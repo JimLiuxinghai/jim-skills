@@ -9,6 +9,7 @@
 | `capture-hubtoday-chrome-dev` | 抓取 HubToday 及 Chrome Developers / OpenAI / Claude 博客更新 | `/Users/yangyilin/docs/ai-list/YYYY-MM-DD/*.md` |
 | `capture-x-ai-lists` | 抓取两个固定 X Lists 最近 1 小时内容并按小时归档 | `/Users/yangyilin/docs/ai-list/YYYY-MM-DD/HH-00.md` |
 | `summarize-ai-list-daily` | 汇总昨日 `ai-list` 目录下全部 Markdown 为 `daily.md` | `/Users/yangyilin/docs/ai-list/YYYY-MM-DD/daily.md` |
+| [`wechat-article-publisher`](skills/wechat-article-publisher/SKILL.md) | 核实资料、撰写配图，按授权保存微信草稿并同步 ai.concitech | 本地 Markdown、微信公众号草稿、站点长文 |
 
 ## 目录结构
 
